@@ -717,7 +717,7 @@ function countDays(time_a, time_b){
     let days = (d2 - d1) / (1000 * 60 * 60 * 24)
         days = Math.round(days)
 
-    return days <= 0 ? 0 : days
+    return 1 //days <= 0 ? 0 : days
 }
 
 function decodePG(pg){
